@@ -1,0 +1,4 @@
+,R² prueba,RMSE prueba (años),R² entrenamiento,R² CV-5 (media),R² CV-5 (DE)
+RLM-A (completo),0.916,2.8,0.934,0.922,0.024
+RLM-B (sin índice ni polio),0.916,2.797,0.932,0.922,0.019
+Random Forest,0.939,2.387,0.984,0.921,0.026

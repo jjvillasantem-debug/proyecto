@@ -1,0 +1,7 @@
+variable,media desarrollados,media en desarrollo,diferencia,IC95 BCa inf,IC95 BCa sup,p permutación,d Cohen,delta Cliff,p Holm
+Esperanza de vida (años),79.1979,67.1115,12.0864,10.3089,13.852,0.0001,1.5162,0.8514,0.0006
+Mortalidad adulta (‰),93.4248,216.0014,-122.5766,-145.4358,-98.8511,0.0001,-1.1623,-0.7589,0.0006
+Escolaridad (años),15.8455,11.3303,4.5152,3.8156,5.2903,0.0001,1.7636,0.8767,0.0006
+Gasto en salud (% gasto público),7.5821,5.5771,2.005,1.355,2.9303,0.0001,1.1331,0.5868,0.0006
+ln(PIB per cápita),9.7762,7.5072,2.269,1.8509,2.6581,0.0001,1.8165,0.8423,0.0006
+Índice de ingresos,0.8525,0.615,0.2375,0.2082,0.2669,0.0001,1.7791,0.9258,0.0006

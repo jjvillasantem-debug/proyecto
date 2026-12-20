@@ -1,0 +1,16 @@
+,delta_rmse
+Mortalidad adulta (‰),6.5786
+Índice de ingresos (0-1),0.6326
+ln(1+VIH/SIDA),0.3072
+Delgadez 10-19 años (%),0.1092
+Inmunización difteria (%),0.0306
+ln(1+muertes infantiles),0.0234
+Inmunización polio (%),0.0161
+Escolaridad (años),0.0105
+ln(1+sarampión),0.004
+País en desarrollo (1=sí),0.0018
+Inmunización hepatitis B (%),-0.0016
+Gasto en salud (% gasto público),-0.013
+ln(1+gasto salud/PIBpc),-0.0155
+ln(PIB per cápita),-0.017
+Alcohol (L/pers.),-0.0178

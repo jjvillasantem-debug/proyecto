@@ -1,0 +1,711 @@
+{
+ "limpieza": {
+  "filas_inicial": 2938,
+  "filas_final": 2928,
+  "paises": 183,
+  "reglas": {
+   "escolaridad == 0": 26,
+   "idh_ingresos == 0": 130,
+   "imc fuera de [10,50]": 1414,
+   "mort_adulta incoherente": 506,
+   "poblacion incoherente": 1167,
+   "hepatitis_b incoherente (vs mediana del país)": 168,
+   "polio incoherente (vs mediana del país)": 171,
+   "difteria incoherente (vs mediana del país)": 171,
+   "pib_pc incoherente (vs mediana del país)": 535,
+   "alcohol ~0 con mediana >= 1 L": 129
+  },
+  "faltantes_antes": 6930,
+  "faltantes_despues": 2656
+ },
+ "balance_clase_70": 0.5560109289617486,
+ "bm": {
+  "duplicados": 19591,
+  "filas_raw": 102597,
+  "indicadores_totales": 3827,
+  "indicadores_usados": 24
+ },
+ "tg3": {
+  "max_dif_bm_onu": 0.0,
+  "n_comp": 66,
+  "anios_onu": [
+   1950,
+   2100
+  ]
+ },
+ "corr_top": {
+  "mort_adulta": -0.923,
+  "idh_ingresos": 0.89,
+  "escolaridad": 0.787,
+  "ln_vih_sida": -0.766,
+  "ln_pib_pc": 0.727,
+  "difteria": 0.631,
+  "polio": 0.627,
+  "ln_muertes_infantiles": -0.592,
+  "delgadez_10_19": -0.477,
+  "alcohol": 0.403,
+  "hepatitis_b": 0.372,
+  "gasto_salud_total": 0.231
+ },
+ "ganancia_2000_2015": {
+  "media_mundial": 4.866666666666667,
+  "peru": 4.099999999999994,
+  "peru_2000": 71.4,
+  "peru_2015": 75.5
+ },
+ "peru_bm": {
+  "le_1960": 50.597,
+  "le_2019": 76.275,
+  "le_2021": 71.596,
+  "le_2024": 77.941,
+  "min_anio": 1960,
+  "ganancia_1960_2019": 25.678000000000004,
+  "caida_2020": -2.443000000000012,
+  "caida_2021": -2.23599999999999,
+  "caida_1970": -8.088000000000001,
+  "le_1970": 47.728,
+  "caida_2019_2021": -4.679000000000002,
+  "rebote_2022": 5.2379999999999995,
+  "pendiente_anual": 0.4295819055944055,
+  "r2_tendencia": 0.9680503900462607
+ },
+ "peru_corr": {
+  "mort_infantil": -0.982,
+  "mort_menores5": -0.98,
+  "fecundidad": -0.98,
+  "mort_adulta_mujeres": -0.961,
+  "mort_adulta_hombres": -0.944,
+  "pobreza_nacional": -0.751,
+  "desempleo": -0.4,
+  "matricula_primaria": -0.266,
+  "gasto_salud_pib": 0.326,
+  "gasto_publico_salud_pib": 0.471,
+  "ln_pib_pc": 0.704,
+  "inmunizacion_dpt": 0.756,
+  "poblacion_65mas": 0.772,
+  "inmunizacion_sarampion": 0.779,
+  "gasto_salud_pc_usd": 0.799,
+  "agua_basica": 0.866,
+  "saneamiento_basico": 0.866,
+  "medicos_1000": 0.882,
+  "urbanizacion": 0.968,
+  "matricula_secundaria": 0.97,
+  "esp_vida_mujeres": 0.999,
+  "esp_vida_hombres": 0.999
+ },
+ "peru_un": {
+  "le_1950": 46.032,
+  "le_2023": 77.74,
+  "brecha_alc_2023": 2.048000000000002,
+  "brecha_mundo_2023": 4.570999999999998,
+  "brecha_alc_2000": -0.992999999999995,
+  "brecha_alc_2015": 0.9380000000000024,
+  "brecha_alc_2021": -0.23299999999998988,
+  "anios_sobre_alc": [
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2022,
+   2023
+  ],
+  "sexo_2023": 4.710000000000008,
+  "sexo_2020": 7.5789999999999935,
+  "sexo_1950": 2.8699999999999974,
+  "caida_h_2020": -3.708999999999989,
+  "caida_m_2020": -0.5999999999999943,
+  "e65_1950": 11.899,
+  "e65_2023": 19.538,
+  "mi_1950": 151.541,
+  "mi_2023": 11.689,
+  "mi_alc_2023": 13.115,
+  "mi_mundo_2023": 27.271,
+  "hale_2000": 65.4,
+  "hale_2019": 68.4,
+  "hale_2021": 63.0,
+  "hale_mundo_2019": 63.5,
+  "hale_mundo_2021": 61.9,
+  "hale_americas_2019": 65.8,
+  "hale_americas_2021": 63.2,
+  "anios_mala_salud_2019": 7.875,
+  "proy_2050": [
+   82.33,
+   80.055,
+   77.023
+  ],
+  "proy_2100": [
+   88.35,
+   86.356,
+   81.734
+  ]
+ },
+ "peru_dep_desc": {
+  "rango_1995": 10.399999999999999,
+  "rango_2020": 5.800000000000011,
+  "rango_2030": 6.3999999999999915,
+  "sd_1995": 2.926328758017457,
+  "sd_2020": 1.988927684289537,
+  "sd_2030": 1.9448650338776727,
+  "max_1995": [
+   "Callao",
+   74.0
+  ],
+  "min_1995": [
+   "Huancavelica",
+   63.6
+  ],
+  "max_2020": [
+   "Callao",
+   79.9
+  ],
+  "min_2020": [
+   "Huancavelica",
+   74.1
+  ],
+  "mayor_ganancia": [
+   "Huancavelica",
+   10.499999999999993
+  ],
+  "menor_ganancia": [
+   "Callao",
+   5.900000000000006
+  ],
+  "min_2030": [
+   "Huancavelica",
+   75.2
+  ],
+  "max_2030": [
+   "Callao",
+   81.6
+  ]
+ },
+ "distribuciones": [
+  {
+   "grupo": "Desarrollados",
+   "n": 32,
+   "media": 79.2,
+   "DE": 3.22,
+   "asimetría": -0.84,
+   "Shapiro W": 0.84,
+   "Shapiro p": 0.0003,
+   "KS p (normal)*": 0.086,
+   "KS p (skewnorm)*": 0.172,
+   "AIC normal": 168.7,
+   "AIC skewnorm": 150.2
+  },
+  {
+   "grupo": "En desarrollo",
+   "n": 151,
+   "media": 67.11,
+   "DE": 8.63,
+   "asimetría": -0.52,
+   "Shapiro W": 0.939,
+   "Shapiro p": 0.0,
+   "KS p (normal)*": 0.005,
+   "KS p (skewnorm)*": 0.103,
+   "AIC normal": 1082.5,
+   "AIC skewnorm": 1062.4
+  }
+ ],
+ "inferencia_le": {
+  "n_desarrollados": 32,
+  "n_en_desarrollo": 151,
+  "media_desarrollados": 79.1978515625,
+  "media_en_desarrollo": 67.11146523178807,
+  "diferencia": 12.086386330711932,
+  "p_permutacion": 9.999000099990002e-05,
+  "ic_pct": [
+   10.332150216007873,
+   13.870603657905615
+  ],
+  "ic_bca": [
+   10.308859327517998,
+   13.8520160318898
+  ],
+  "dif_mediana": 11.221874999999997,
+  "p_mediana": 0.00029997000299970003,
+  "ic_mediana": [
+   8.243750000000006,
+   13.678203124999992
+  ],
+  "d_cohen": 1.5161803038997181,
+  "cliffs": 0.8514072847682119,
+  "p_welch": 2.286250593433668e-26,
+  "p_mannwhitney": 4.1808968449142807e-14
+ },
+ "inferencia_vars": [
+  {
+   "variable": "Esperanza de vida (años)",
+   "media desarrollados": 79.1979,
+   "media en desarrollo": 67.1115,
+   "diferencia": 12.0864,
+   "IC95 BCa inf": 10.3089,
+   "IC95 BCa sup": 13.852,
+   "p permutación": 0.0001,
+   "d Cohen": 1.5162,
+   "delta Cliff": 0.8514,
+   "p Holm": 0.0006
+  },
+  {
+   "variable": "Mortalidad adulta (‰)",
+   "media desarrollados": 93.4248,
+   "media en desarrollo": 216.0014,
+   "diferencia": -122.5766,
+   "IC95 BCa inf": -145.4358,
+   "IC95 BCa sup": -98.8511,
+   "p permutación": 0.0001,
+   "d Cohen": -1.1623,
+   "delta Cliff": -0.7589,
+   "p Holm": 0.0006
+  },
+  {
+   "variable": "Escolaridad (años)",
+   "media desarrollados": 15.8455,
+   "media en desarrollo": 11.3303,
+   "diferencia": 4.5152,
+   "IC95 BCa inf": 3.8156,
+   "IC95 BCa sup": 5.2903,
+   "p permutación": 0.0001,
+   "d Cohen": 1.7636,
+   "delta Cliff": 0.8767,
+   "p Holm": 0.0006
+  },
+  {
+   "variable": "Gasto en salud (% gasto público)",
+   "media desarrollados": 7.5821,
+   "media en desarrollo": 5.5771,
+   "diferencia": 2.005,
+   "IC95 BCa inf": 1.355,
+   "IC95 BCa sup": 2.9303,
+   "p permutación": 0.0001,
+   "d Cohen": 1.1331,
+   "delta Cliff": 0.5868,
+   "p Holm": 0.0006
+  },
+  {
+   "variable": "ln(PIB per cápita)",
+   "media desarrollados": 9.7762,
+   "media en desarrollo": 7.5072,
+   "diferencia": 2.269,
+   "IC95 BCa inf": 1.8509,
+   "IC95 BCa sup": 2.6581,
+   "p permutación": 0.0001,
+   "d Cohen": 1.8165,
+   "delta Cliff": 0.8423,
+   "p Holm": 0.0006
+  },
+  {
+   "variable": "Índice de ingresos",
+   "media desarrollados": 0.8525,
+   "media en desarrollo": 0.615,
+   "diferencia": 0.2375,
+   "IC95 BCa inf": 0.2082,
+   "IC95 BCa sup": 0.2669,
+   "p permutación": 0.0001,
+   "d Cohen": 1.7791,
+   "delta Cliff": 0.9258,
+   "p Holm": 0.0006
+  }
+ ],
+ "robustez_2015": {
+  "dif": 11.019308774834428,
+  "p": 9.999000099990002e-05,
+  "ic_bca": [
+   9.33173322121551,
+   12.726697623126805
+  ],
+  "n": [
+   32,
+   151
+  ]
+ },
+ "peru_posicion": {
+  "le": 73.6625,
+  "media_en_desarrollo": 67.11146523178807,
+  "z": 0.7588167185948781,
+  "percentil": 74.17218543046357,
+  "brecha_desarrollados": 5.535351562500011
+ },
+ "peru_dep_inf": {
+  "pendiente": -0.013610559668667395,
+  "ic_pendiente": [
+   -0.015927930216581794,
+   -0.010736123725455016
+  ],
+  "p_perm_beta": 9.999000099990002e-05,
+  "spearman": -0.9193983802545316,
+  "p_spearman": 8.493322756996804e-11,
+  "dif_sd": 0.9374010737279201,
+  "ic_dif_sd": [
+   0.5972290500441484,
+   1.2302936542018357
+  ],
+  "n": 25
+ },
+ "split": {
+  "n_train": 2336,
+  "n_test": 592,
+  "paises_train": 146,
+  "paises_test": 37
+ },
+ "rlmA": {
+  "r2_train": 0.9340407256931496,
+  "r2": 0.9161008452776028,
+  "rmse": 2.7998007147694275,
+  "vif_max": 15.492431424935786
+ },
+ "rlmB": {
+  "r2_train": 0.9316568350284443,
+  "r2": 0.9162877726534671,
+  "rmse": 2.7966799965764833,
+  "vif_max": 5.640448799430469
+ },
+ "coef_B": {
+  "Intercepto": {
+   "coef": 66.84095054588087,
+   "p": 9.954142117576472e-72,
+   "IC95 inf": 63.00783298808063,
+   "IC95 sup": 70.67406810368111,
+   "beta est.": null,
+   "VIF": null
+  },
+  "Mortalidad adulta (‰)": {
+   "coef": -0.05943655052161643,
+   "p": 4.477225699297323e-30,
+   "IC95 inf": -0.0675237619488613,
+   "IC95 sup": -0.05134933909437156,
+   "beta est.": -0.7243663595368118,
+   "VIF": 5.640448799430469
+  },
+  "ln(1+muertes infantiles)": {
+   "coef": -0.21836095342150952,
+   "p": 0.062902632504341,
+   "IC95 inf": -0.44862527584875533,
+   "IC95 sup": 0.01190336900573627,
+   "beta est.": -0.03759160284984866,
+   "VIF": 2.5913595990559886
+  },
+  "Alcohol (L/pers.)": {
+   "coef": 0.13018593317493976,
+   "p": 0.007328546426454622,
+   "IC95 inf": 0.035584465103400215,
+   "IC95 sup": 0.2247874012464793,
+   "beta est.": 0.05536116601416798,
+   "VIF": 1.9879237156835479
+  },
+  "ln(1+gasto salud/PIBpc)": {
+   "coef": -0.08057380943681591,
+   "p": 0.09178940904869698,
+   "IC95 inf": -0.1744010087143817,
+   "IC95 sup": 0.013253389840749863,
+   "beta est.": -0.023051826534266042,
+   "VIF": 1.457522304974498
+  },
+  "Inmunización hepatitis B (%)": {
+   "coef": -0.014180624306599377,
+   "p": 0.09247684063983935,
+   "IC95 inf": -0.030729055577180628,
+   "IC95 sup": 0.0023678069639818736,
+   "beta est.": -0.028485055443049943,
+   "VIF": 2.186171106303231
+  },
+  "ln(1+sarampión)": {
+   "coef": 0.022634886489063324,
+   "p": 0.5202448027781682,
+   "IC95 inf": -0.04677439309169289,
+   "IC95 sup": 0.09204416606981954,
+   "beta est.": 0.007658257567865194,
+   "VIF": 1.8004985731748335
+  },
+  "Gasto en salud (% gasto público)": {
+   "coef": 0.04972390573469132,
+   "p": 0.2781517295643768,
+   "IC95 inf": -0.040557601052685466,
+   "IC95 sup": 0.1400054125220681,
+   "beta est.": 0.012664622113529518,
+   "VIF": 1.1784917871655591
+  },
+  "Inmunización difteria (%)": {
+   "coef": 0.07981063993476942,
+   "p": 1.0225458660377405e-08,
+   "IC95 inf": 0.05385788676649558,
+   "IC95 sup": 0.10576339310304325,
+   "beta est.": 0.13258162478697016,
+   "VIF": 2.816867925971178
+  },
+  "ln(1+VIH/SIDA)": {
+   "coef": 0.3853168153175375,
+   "p": 0.36502206112634833,
+   "IC95 inf": -0.45277293792549245,
+   "IC95 sup": 1.2234065685605673,
+   "beta est.": 0.029967725710047285,
+   "VIF": 3.886922234890168
+  },
+  "ln(PIB per cápita)": {
+   "coef": 0.3733982455391671,
+   "p": 0.02047679026350142,
+   "IC95 inf": 0.058444283824445664,
+   "IC95 sup": 0.6883522072538886,
+   "beta est.": 0.060986724864470224,
+   "VIF": 3.119337933549092
+  },
+  "Delgadez 10-19 años (%)": {
+   "coef": -0.0679195319174984,
+   "p": 0.06428989400204162,
+   "IC95 inf": -0.13992209909211595,
+   "IC95 sup": 0.00408303525711913,
+   "beta est.": -0.02970098970236945,
+   "VIF": 1.5935887813243386
+  },
+  "Escolaridad (años)": {
+   "coef": 0.45543686187941734,
+   "p": 4.384624617995467e-06,
+   "IC95 inf": 0.26684974045294546,
+   "IC95 sup": 0.6440239833058892,
+   "beta est.": 0.1458326356497595,
+   "VIF": 3.4004975848054393
+  },
+  "País en desarrollo (1=sí)": {
+   "coef": -0.4153859460906526,
+   "p": 0.31138952636339884,
+   "IC95 inf": -1.2235641607730097,
+   "IC95 sup": 0.39279226859170435,
+   "beta est.": -0.016332344660146703,
+   "VIF": 1.8395969583787446
+  }
+ },
+ "diagnostico": {
+  "bp": 27.572402753261613,
+  "bp_p": 0.010376499185774561,
+  "shapiro_w": 0.9470574838231385,
+  "shapiro_p": 3.2901329995519435e-28,
+  "jb_p": 0.0,
+  "asimetria_res": 0.06536750248807997,
+  "curtosis_res": 6.558642423205285,
+  "cook_max": 0.042862483700279834,
+  "n_cook": 162,
+  "n": 2336
+ },
+ "rf": {
+  "r2": 0.9390298586736021,
+  "rmse": 2.386749983524753,
+  "r2_train": 0.9843849962920856,
+  "cv_rmse": 1.5920124371211801,
+  "params": {
+   "max_depth": 12,
+   "max_features": 0.6,
+   "min_samples_leaf": 5,
+   "n_estimators": 300
+  }
+ },
+ "comparacion": [
+  {
+   "index": "RLM-A (completo)",
+   "R² prueba": 0.9161,
+   "RMSE prueba (años)": 2.7998,
+   "R² entrenamiento": 0.934,
+   "R² CV-5 (media)": 0.9224,
+   "R² CV-5 (DE)": 0.0244
+  },
+  {
+   "index": "RLM-B (sin índice ni polio)",
+   "R² prueba": 0.9163,
+   "RMSE prueba (años)": 2.7967,
+   "R² entrenamiento": 0.9317,
+   "R² CV-5 (media)": 0.9225,
+   "R² CV-5 (DE)": 0.0194
+  },
+  {
+   "index": "Random Forest",
+   "R² prueba": 0.939,
+   "RMSE prueba (años)": 2.3867,
+   "R² entrenamiento": 0.9844,
+   "R² CV-5 (media)": 0.9209,
+   "R² CV-5 (DE)": 0.0264
+  }
+ ],
+ "delta_rmse": {
+  "A": [
+   0.4130507312446743,
+   0.03569891146406845,
+   0.8788445790956914
+  ],
+  "B": [
+   0.40993001305173005,
+   0.026434894363414313,
+   0.8871179940227177
+  ]
+ },
+ "importancia_rf": {
+  "Mortalidad adulta (‰)": 6.578564407905979,
+  "Índice de ingresos (0-1)": 0.6325572409891914,
+  "ln(1+VIH/SIDA)": 0.30724110282947653,
+  "Delgadez 10-19 años (%)": 0.10919145423420411,
+  "Inmunización difteria (%)": 0.03064233604139477,
+  "ln(1+muertes infantiles)": 0.02337088825025011,
+  "Inmunización polio (%)": 0.016106772824690953,
+  "Escolaridad (años)": 0.010546625737190719,
+  "ln(1+sarampión)": 0.004027817801899447,
+  "País en desarrollo (1=sí)": 0.0017811465247749903,
+  "Inmunización hepatitis B (%)": -0.0015646032667845588,
+  "Gasto en salud (% gasto público)": -0.013006261168211419,
+  "ln(1+gasto salud/PIBpc)": -0.0154909251937277,
+  "ln(PIB per cápita)": -0.017027906153046547,
+  "Alcohol (L/pers.)": -0.017838490485763515
+ },
+ "clasificacion": [
+  {
+   "modelo": "Regresión logística",
+   "exactitud": 0.9274,
+   "precisión": 0.9102,
+   "sensibilidad": 0.9139,
+   "F1": 0.9121,
+   "ROC-AUC": 0.988,
+   "VN": 326,
+   "FP": 22,
+   "FN": 21,
+   "VP": 223
+  },
+  {
+   "modelo": "Random Forest",
+   "exactitud": 0.9291,
+   "precisión": 0.904,
+   "sensibilidad": 0.9262,
+   "F1": 0.915,
+   "ROC-AUC": 0.9873,
+   "VN": 324,
+   "FP": 24,
+   "FN": 18,
+   "VP": 226
+  }
+ ],
+ "peru_modelo": {
+  "rmse_rlm": 0.9327936884044675,
+  "rmse_rf": 0.9131400408468611,
+  "sesgo_rlm": 0.1471308434730325,
+  "sesgo_rf": -0.6351314874378158
+ },
+ "peru_contrib": {
+  "ln(1+gasto salud/PIBpc)": -0.16826121209781808,
+  "Inmunización hepatitis B (%)": -0.10824017387717208,
+  "ln(1+muertes infantiles)": -0.022936423657464074,
+  "Gasto en salud (% gasto público)": -0.0024463708819449713,
+  "País en desarrollo (1=sí)": -0.0,
+  "ln(1+sarampión)": 0.01362339829919171,
+  "ln(1+VIH/SIDA)": 0.0776127512183216,
+  "Alcohol (L/pers.)": 0.2130719276125727,
+  "Delgadez 10-19 años (%)": 0.28986853308062094,
+  "Inmunización difteria (%)": 0.2929342200607354,
+  "ln(PIB per cápita)": 0.4011133842811297,
+  "Escolaridad (años)": 0.9466755494904794,
+  "Mortalidad adulta (‰)": 5.2126819046128
+ },
+ "peru_2015": {
+  "obs": 75.5,
+  "media_desarrollo": 69.69006622516557,
+  "rango": 37
+ },
+ "peru_ts": {
+  "m1": [
+   {
+    "index": "Intercepto",
+    "coef": 52.3403,
+    "EE NW": 14.8795,
+    "t": 3.5176,
+    "p": 0.0009
+   },
+   {
+    "index": "ln(PIB per cápita)",
+    "coef": -3.821,
+    "EE NW": 1.4567,
+    "t": -2.6231,
+    "p": 0.0115
+   },
+   {
+    "index": "Matrícula secundaria (%)",
+    "coef": 0.2244,
+    "EE NW": 0.0727,
+    "t": 3.0874,
+    "p": 0.0033
+   },
+   {
+    "index": "Urbanización (%)",
+    "coef": 0.413,
+    "EE NW": 0.1982,
+    "t": 2.083,
+    "p": 0.0423
+   }
+  ],
+  "r2_1": 0.9556090816418245,
+  "n1": 55,
+  "m2": [
+   {
+    "index": "Intercepto",
+    "coef": 26.9343,
+    "EE NW": 17.3842,
+    "t": 1.5494,
+    "p": 0.137
+   },
+   {
+    "index": "ln(PIB per cápita)",
+    "coef": 4.6264,
+    "EE NW": 3.1385,
+    "t": 1.4741,
+    "p": 0.156
+   },
+   {
+    "index": "Gasto en salud (% PIB)",
+    "coef": -0.9247,
+    "EE NW": 0.6129,
+    "t": -1.5088,
+    "p": 0.147
+   },
+   {
+    "index": "Matrícula secundaria (%)",
+    "coef": 0.1249,
+    "EE NW": 0.1191,
+    "t": 1.0494,
+    "p": 0.3065
+   }
+  ],
+  "r2_2": 0.8124250417343957,
+  "n2": 24,
+  "m3": [
+   {
+    "index": "Intercepto",
+    "coef": -1.1812,
+    "EE NW": 1.2764,
+    "t": -0.9254,
+    "p": 0.3592
+   },
+   {
+    "index": "Δ ln(PIB pc)",
+    "coef": 0.165,
+    "EE NW": 2.22,
+    "t": 0.0743,
+    "p": 0.941
+   },
+   {
+    "index": "Δ matrícula sec.",
+    "coef": 0.0294,
+    "EE NW": 0.041,
+    "t": 0.7177,
+    "p": 0.4763
+   },
+   {
+    "index": "Δ urbanización",
+    "coef": 3.3369,
+    "EE NW": 2.7218,
+    "t": 1.226,
+    "p": 0.2259
+   }
+  ],
+  "r2_3": 0.12497534285827483,
+  "n3": 54,
+  "corr_pib_gasto": 0.5403122148965614
+ }
+}

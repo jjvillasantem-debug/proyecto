@@ -1,0 +1,901 @@
+departamento,anio,esperanza_vida,proyeccion
+Amazonas,1995,66.8,0
+Áncash,1995,68.5,0
+Apurímac,1995,65.9,0
+Arequipa,1995,71.7,0
+Ayacucho,1995,65.4,0
+Cajamarca,1995,68.7,0
+Callao,1995,74.0,0
+Cusco,1995,65.4,0
+Huancavelica,1995,63.6,0
+Huánuco,1995,65.9,0
+Ica,1995,72.1,0
+Junín,1995,67.3,0
+La Libertad,1995,71.7,0
+Lambayeque,1995,72.0,0
+Lima,1995,73.7,0
+Loreto,1995,67.4,0
+Madre de Dios,1995,66.3,0
+Moquegua,1995,71.2,0
+Pasco,1995,66.7,0
+Piura,1995,69.6,0
+Puno,1995,65.2,0
+San Martín,1995,67.5,0
+Tacna,1995,69.5,0
+Tumbes,1995,69.6,0
+Ucayali,1995,65.4,0
+Amazonas,1996,67.4,0
+Áncash,1996,69.0,0
+Apurímac,1996,66.5,0
+Arequipa,1996,72.2,0
+Ayacucho,1996,66.1,0
+Cajamarca,1996,69.2,0
+Callao,1996,74.3,0
+Cusco,1996,66.0,0
+Huancavelica,1996,64.5,0
+Huánuco,1996,66.6,0
+Ica,1996,72.6,0
+Junín,1996,67.9,0
+La Libertad,1996,72.1,0
+Lambayeque,1996,72.5,0
+Lima,1996,74.0,0
+Loreto,1996,67.9,0
+Madre de Dios,1996,66.9,0
+Moquegua,1996,71.6,0
+Pasco,1996,67.3,0
+Piura,1996,70.1,0
+Puno,1996,65.7,0
+San Martín,1996,67.9,0
+Tacna,1996,69.9,0
+Tumbes,1996,70.0,0
+Ucayali,1996,66.0,0
+Amazonas,1997,67.8,0
+Áncash,1997,69.5,0
+Apurímac,1997,67.1,0
+Arequipa,1997,72.6,0
+Ayacucho,1997,66.7,0
+Cajamarca,1997,69.7,0
+Callao,1997,74.5,0
+Cusco,1997,66.6,0
+Huancavelica,1997,65.3,0
+Huánuco,1997,67.2,0
+Ica,1997,73.1,0
+Junín,1997,68.5,0
+La Libertad,1997,72.5,0
+Lambayeque,1997,72.9,0
+Lima,1997,74.3,0
+Loreto,1997,68.4,0
+Madre de Dios,1997,67.5,0
+Moquegua,1997,72.1,0
+Pasco,1997,67.9,0
+Piura,1997,70.5,0
+Puno,1997,66.2,0
+San Martín,1997,68.4,0
+Tacna,1997,70.4,0
+Tumbes,1997,70.5,0
+Ucayali,1997,66.6,0
+Amazonas,1998,68.3,0
+Áncash,1998,70.0,0
+Apurímac,1998,67.6,0
+Arequipa,1998,73.0,0
+Ayacucho,1998,67.2,0
+Cajamarca,1998,70.1,0
+Callao,1998,74.8,0
+Cusco,1998,67.2,0
+Huancavelica,1998,66.1,0
+Huánuco,1998,67.9,0
+Ica,1998,73.5,0
+Junín,1998,69.0,0
+La Libertad,1998,72.9,0
+Lambayeque,1998,73.3,0
+Lima,1998,74.7,0
+Loreto,1998,68.9,0
+Madre de Dios,1998,68.0,0
+Moquegua,1998,72.5,0
+Pasco,1998,68.5,0
+Piura,1998,70.9,0
+Puno,1998,66.8,0
+San Martín,1998,68.8,0
+Tacna,1998,70.8,0
+Tumbes,1998,70.9,0
+Ucayali,1998,67.2,0
+Amazonas,1999,68.8,0
+Áncash,1999,70.5,0
+Apurímac,1999,68.2,0
+Arequipa,1999,73.4,0
+Ayacucho,1999,67.8,0
+Cajamarca,1999,70.5,0
+Callao,1999,75.1,0
+Cusco,1999,67.7,0
+Huancavelica,1999,66.9,0
+Huánuco,1999,68.5,0
+Ica,1999,74.0,0
+Junín,1999,69.6,0
+La Libertad,1999,73.2,0
+Lambayeque,1999,73.7,0
+Lima,1999,75.0,0
+Loreto,1999,69.4,0
+Madre de Dios,1999,68.6,0
+Moquegua,1999,72.9,0
+Pasco,1999,69.0,0
+Piura,1999,71.3,0
+Puno,1999,67.3,0
+San Martín,1999,69.2,0
+Tacna,1999,71.2,0
+Tumbes,1999,71.3,0
+Ucayali,1999,67.7,0
+Amazonas,2000,69.2,0
+Áncash,2000,70.9,0
+Apurímac,2000,68.7,0
+Arequipa,2000,73.7,0
+Ayacucho,2000,68.3,0
+Cajamarca,2000,71.0,0
+Callao,2000,75.4,0
+Cusco,2000,68.2,0
+Huancavelica,2000,67.6,0
+Huánuco,2000,69.0,0
+Ica,2000,74.5,0
+Junín,2000,70.0,0
+La Libertad,2000,73.6,0
+Lambayeque,2000,74.1,0
+Lima,2000,75.3,0
+Loreto,2000,69.9,0
+Madre de Dios,2000,69.1,0
+Moquegua,2000,73.3,0
+Pasco,2000,69.5,0
+Piura,2000,71.7,0
+Puno,2000,67.8,0
+San Martín,2000,69.6,0
+Tacna,2000,71.6,0
+Tumbes,2000,71.8,0
+Ucayali,2000,68.2,0
+Amazonas,2001,69.6,0
+Áncash,2001,71.4,0
+Apurímac,2001,69.1,0
+Arequipa,2001,74.1,0
+Ayacucho,2001,68.7,0
+Cajamarca,2001,71.4,0
+Callao,2001,75.7,0
+Cusco,2001,68.7,0
+Huancavelica,2001,68.2,0
+Huánuco,2001,69.5,0
+Ica,2001,74.9,0
+Junín,2001,70.5,0
+La Libertad,2001,74.0,0
+Lambayeque,2001,74.4,0
+Lima,2001,75.6,0
+Loreto,2001,70.3,0
+Madre de Dios,2001,69.5,0
+Moquegua,2001,73.7,0
+Pasco,2001,70.0,0
+Piura,2001,72.1,0
+Puno,2001,68.3,0
+San Martín,2001,70.0,0
+Tacna,2001,72.0,0
+Tumbes,2001,72.2,0
+Ucayali,2001,68.7,0
+Amazonas,2002,70.0,0
+Áncash,2002,71.8,0
+Apurímac,2002,69.6,0
+Arequipa,2002,74.4,0
+Ayacucho,2002,69.2,0
+Cajamarca,2002,71.8,0
+Callao,2002,76.0,0
+Cusco,2002,69.1,0
+Huancavelica,2002,68.8,0
+Huánuco,2002,70.0,0
+Ica,2002,75.4,0
+Junín,2002,71.0,0
+La Libertad,2002,74.3,0
+Lambayeque,2002,74.8,0
+Lima,2002,75.9,0
+Loreto,2002,70.8,0
+Madre de Dios,2002,70.0,0
+Moquegua,2002,74.1,0
+Pasco,2002,70.4,0
+Piura,2002,72.5,0
+Puno,2002,68.7,0
+San Martín,2002,70.4,0
+Tacna,2002,72.4,0
+Tumbes,2002,72.6,0
+Ucayali,2002,69.2,0
+Amazonas,2003,70.4,0
+Áncash,2003,72.2,0
+Apurímac,2003,70.0,0
+Arequipa,2003,74.8,0
+Ayacucho,2003,69.6,0
+Cajamarca,2003,72.2,0
+Callao,2003,76.2,0
+Cusco,2003,69.6,0
+Huancavelica,2003,69.3,0
+Huánuco,2003,70.5,0
+Ica,2003,75.8,0
+Junín,2003,71.4,0
+La Libertad,2003,74.6,0
+Lambayeque,2003,75.2,0
+Lima,2003,76.1,0
+Loreto,2003,71.2,0
+Madre de Dios,2003,70.4,0
+Moquegua,2003,74.5,0
+Pasco,2003,70.9,0
+Piura,2003,72.9,0
+Puno,2003,69.2,0
+San Martín,2003,70.8,0
+Tacna,2003,72.8,0
+Tumbes,2003,73.0,0
+Ucayali,2003,69.7,0
+Amazonas,2004,70.7,0
+Áncash,2004,72.5,0
+Apurímac,2004,70.4,0
+Arequipa,2004,75.1,0
+Ayacucho,2004,69.9,0
+Cajamarca,2004,72.5,0
+Callao,2004,76.5,0
+Cusco,2004,70.0,0
+Huancavelica,2004,69.8,0
+Huánuco,2004,70.9,0
+Ica,2004,76.1,0
+Junín,2004,71.7,0
+La Libertad,2004,74.9,0
+Lambayeque,2004,75.5,0
+Lima,2004,76.4,0
+Loreto,2004,71.5,0
+Madre de Dios,2004,70.8,0
+Moquegua,2004,74.8,0
+Pasco,2004,71.2,0
+Piura,2004,73.2,0
+Puno,2004,69.6,0
+San Martín,2004,71.1,0
+Tacna,2004,73.1,0
+Tumbes,2004,73.3,0
+Ucayali,2004,70.1,0
+Amazonas,2005,71.1,0
+Áncash,2005,72.9,0
+Apurímac,2005,70.7,0
+Arequipa,2005,75.4,0
+Ayacucho,2005,70.3,0
+Cajamarca,2005,72.8,0
+Callao,2005,76.8,0
+Cusco,2005,70.3,0
+Huancavelica,2005,70.2,0
+Huánuco,2005,71.4,0
+Ica,2005,76.5,0
+Junín,2005,72.1,0
+La Libertad,2005,75.2,0
+Lambayeque,2005,75.8,0
+Lima,2005,76.7,0
+Loreto,2005,71.8,0
+Madre de Dios,2005,71.1,0
+Moquegua,2005,75.1,0
+Pasco,2005,71.6,0
+Piura,2005,73.5,0
+Puno,2005,69.9,0
+San Martín,2005,71.4,0
+Tacna,2005,73.5,0
+Tumbes,2005,73.6,0
+Ucayali,2005,70.5,0
+Amazonas,2006,71.4,0
+Áncash,2006,73.2,0
+Apurímac,2006,71.0,0
+Arequipa,2006,75.7,0
+Ayacucho,2006,70.6,0
+Cajamarca,2006,73.1,0
+Callao,2006,77.0,0
+Cusco,2006,70.6,0
+Huancavelica,2006,70.6,0
+Huánuco,2006,71.7,0
+Ica,2006,76.8,0
+Junín,2006,72.4,0
+La Libertad,2006,75.5,0
+Lambayeque,2006,76.1,0
+Lima,2006,76.9,0
+Loreto,2006,72.1,0
+Madre de Dios,2006,71.5,0
+Moquegua,2006,75.4,0
+Pasco,2006,71.9,0
+Piura,2006,73.8,0
+Puno,2006,70.3,0
+San Martín,2006,71.7,0
+Tacna,2006,73.8,0
+Tumbes,2006,73.9,0
+Ucayali,2006,70.9,0
+Amazonas,2007,71.7,0
+Áncash,2007,73.5,0
+Apurímac,2007,71.3,0
+Arequipa,2007,76.0,0
+Ayacucho,2007,70.9,0
+Cajamarca,2007,73.4,0
+Callao,2007,77.3,0
+Cusco,2007,70.9,0
+Huancavelica,2007,71.0,0
+Huánuco,2007,72.1,0
+Ica,2007,77.0,0
+Junín,2007,72.6,0
+La Libertad,2007,75.8,0
+Lambayeque,2007,76.4,0
+Lima,2007,77.2,0
+Loreto,2007,72.4,0
+Madre de Dios,2007,71.8,0
+Moquegua,2007,75.7,0
+Pasco,2007,72.2,0
+Piura,2007,74.1,0
+Puno,2007,70.6,0
+San Martín,2007,72.0,0
+Tacna,2007,74.1,0
+Tumbes,2007,74.2,0
+Ucayali,2007,71.2,0
+Amazonas,2008,72.0,0
+Áncash,2008,73.9,0
+Apurímac,2008,71.7,0
+Arequipa,2008,76.3,0
+Ayacucho,2008,71.2,0
+Cajamarca,2008,73.6,0
+Callao,2008,77.5,0
+Cusco,2008,71.3,0
+Huancavelica,2008,71.3,0
+Huánuco,2008,72.5,0
+Ica,2008,77.3,0
+Junín,2008,72.9,0
+La Libertad,2008,76.0,0
+Lambayeque,2008,76.6,0
+Lima,2008,77.4,0
+Loreto,2008,72.7,0
+Madre de Dios,2008,72.2,0
+Moquegua,2008,76.0,0
+Pasco,2008,72.5,0
+Piura,2008,74.4,0
+Puno,2008,71.0,0
+San Martín,2008,72.4,0
+Tacna,2008,74.5,0
+Tumbes,2008,74.5,0
+Ucayali,2008,71.6,0
+Amazonas,2009,72.3,0
+Áncash,2009,74.2,0
+Apurímac,2009,72.0,0
+Arequipa,2009,76.6,0
+Ayacucho,2009,71.5,0
+Cajamarca,2009,73.9,0
+Callao,2009,77.7,0
+Cusco,2009,71.6,0
+Huancavelica,2009,71.7,0
+Huánuco,2009,72.8,0
+Ica,2009,77.6,0
+Junín,2009,73.2,0
+La Libertad,2009,76.3,0
+Lambayeque,2009,76.9,0
+Lima,2009,77.6,0
+Loreto,2009,73.0,0
+Madre de Dios,2009,72.6,0
+Moquegua,2009,76.3,0
+Pasco,2009,72.8,0
+Piura,2009,74.7,0
+Puno,2009,71.3,0
+San Martín,2009,72.7,0
+Tacna,2009,74.8,0
+Tumbes,2009,74.8,0
+Ucayali,2009,71.9,0
+Amazonas,2010,72.6,0
+Áncash,2010,74.5,0
+Apurímac,2010,72.3,0
+Arequipa,2010,76.9,0
+Ayacucho,2010,71.9,0
+Cajamarca,2010,74.2,0
+Callao,2010,77.9,0
+Cusco,2010,71.9,0
+Huancavelica,2010,72.0,0
+Huánuco,2010,73.1,0
+Ica,2010,77.9,0
+Junín,2010,73.5,0
+La Libertad,2010,76.6,0
+Lambayeque,2010,77.2,0
+Lima,2010,77.9,0
+Loreto,2010,73.3,0
+Madre de Dios,2010,73.0,0
+Moquegua,2010,76.6,0
+Pasco,2010,73.2,0
+Piura,2010,75.0,0
+Puno,2010,71.7,0
+San Martín,2010,73.1,0
+Tacna,2010,75.1,0
+Tumbes,2010,75.1,0
+Ucayali,2010,72.3,0
+Amazonas,2011,72.8,0
+Áncash,2011,74.8,0
+Apurímac,2011,72.6,0
+Arequipa,2011,77.2,0
+Ayacucho,2011,72.2,0
+Cajamarca,2011,74.4,0
+Callao,2011,78.1,0
+Cusco,2011,72.2,0
+Huancavelica,2011,72.2,0
+Huánuco,2011,73.4,0
+Ica,2011,78.1,0
+Junín,2011,73.7,0
+La Libertad,2011,76.9,0
+Lambayeque,2011,77.5,0
+Lima,2011,78.1,0
+Loreto,2011,73.6,0
+Madre de Dios,2011,73.5,0
+Moquegua,2011,76.9,0
+Pasco,2011,73.5,0
+Piura,2011,75.3,0
+Puno,2011,72.1,0
+San Martín,2011,73.4,0
+Tacna,2011,75.4,0
+Tumbes,2011,75.4,0
+Ucayali,2011,72.7,0
+Amazonas,2012,73.1,0
+Áncash,2012,75.1,0
+Apurímac,2012,72.9,0
+Arequipa,2012,77.5,0
+Ayacucho,2012,72.5,0
+Cajamarca,2012,74.7,0
+Callao,2012,78.3,0
+Cusco,2012,72.5,0
+Huancavelica,2012,72.5,0
+Huánuco,2012,73.7,0
+Ica,2012,78.4,0
+Junín,2012,74.0,0
+La Libertad,2012,77.2,0
+Lambayeque,2012,77.8,0
+Lima,2012,78.3,0
+Loreto,2012,73.9,0
+Madre de Dios,2012,73.9,0
+Moquegua,2012,77.2,0
+Pasco,2012,73.8,0
+Piura,2012,75.6,0
+Puno,2012,72.4,0
+San Martín,2012,73.7,0
+Tacna,2012,75.7,0
+Tumbes,2012,75.7,0
+Ucayali,2012,73.0,0
+Amazonas,2013,73.3,0
+Áncash,2013,75.3,0
+Apurímac,2013,73.1,0
+Arequipa,2013,77.8,0
+Ayacucho,2013,72.8,0
+Cajamarca,2013,74.9,0
+Callao,2013,78.5,0
+Cusco,2013,72.7,0
+Huancavelica,2013,72.7,0
+Huánuco,2013,74.0,0
+Ica,2013,78.6,0
+Junín,2013,74.2,0
+La Libertad,2013,77.4,0
+Lambayeque,2013,78.0,0
+Lima,2013,78.5,0
+Loreto,2013,74.2,0
+Madre de Dios,2013,74.3,0
+Moquegua,2013,77.4,0
+Pasco,2013,74.1,0
+Piura,2013,75.8,0
+Puno,2013,72.7,0
+San Martín,2013,74.0,0
+Tacna,2013,76.0,0
+Tumbes,2013,75.9,0
+Ucayali,2013,73.3,0
+Amazonas,2014,73.5,0
+Áncash,2014,75.6,0
+Apurímac,2014,73.4,0
+Arequipa,2014,78.1,0
+Ayacucho,2014,73.1,0
+Cajamarca,2014,75.1,0
+Callao,2014,78.7,0
+Cusco,2014,73.0,0
+Huancavelica,2014,73.0,0
+Huánuco,2014,74.3,0
+Ica,2014,78.8,0
+Junín,2014,74.4,0
+La Libertad,2014,77.6,0
+Lambayeque,2014,78.3,0
+Lima,2014,78.7,0
+Loreto,2014,74.5,0
+Madre de Dios,2014,74.6,0
+Moquegua,2014,77.7,0
+Pasco,2014,74.4,0
+Piura,2014,76.0,0
+Puno,2014,73.0,0
+San Martín,2014,74.3,0
+Tacna,2014,76.3,0
+Tumbes,2014,76.1,0
+Ucayali,2014,73.6,0
+Amazonas,2015,73.7,0
+Áncash,2015,75.9,0
+Apurímac,2015,73.7,0
+Arequipa,2015,78.4,0
+Ayacucho,2015,73.4,0
+Cajamarca,2015,75.3,0
+Callao,2015,78.9,0
+Cusco,2015,73.3,0
+Huancavelica,2015,73.2,0
+Huánuco,2015,74.6,0
+Ica,2015,78.9,0
+Junín,2015,74.6,0
+La Libertad,2015,77.9,0
+Lambayeque,2015,78.6,0
+Lima,2015,79.0,0
+Loreto,2015,74.7,0
+Madre de Dios,2015,75.0,0
+Moquegua,2015,78.0,0
+Pasco,2015,74.7,0
+Piura,2015,76.3,0
+Puno,2015,73.3,0
+San Martín,2015,74.6,0
+Tacna,2015,76.6,0
+Tumbes,2015,76.4,0
+Ucayali,2015,73.9,0
+Amazonas,2016,73.9,0
+Áncash,2016,76.1,0
+Apurímac,2016,73.9,0
+Arequipa,2016,78.7,0
+Ayacucho,2016,73.6,0
+Cajamarca,2016,75.5,0
+Callao,2016,79.2,0
+Cusco,2016,73.5,0
+Huancavelica,2016,73.5,0
+Huánuco,2016,74.8,0
+Ica,2016,79.1,0
+Junín,2016,74.8,0
+La Libertad,2016,78.1,0
+Lambayeque,2016,78.8,0
+Lima,2016,79.2,0
+Loreto,2016,75.0,0
+Madre de Dios,2016,75.3,0
+Moquegua,2016,78.2,0
+Pasco,2016,74.9,0
+Piura,2016,76.5,0
+Puno,2016,73.5,0
+San Martín,2016,74.9,0
+Tacna,2016,76.8,0
+Tumbes,2016,76.6,0
+Ucayali,2016,74.2,0
+Amazonas,2017,74.1,0
+Áncash,2017,76.4,0
+Apurímac,2017,74.2,0
+Arequipa,2017,78.9,0
+Ayacucho,2017,73.9,0
+Cajamarca,2017,75.7,0
+Callao,2017,79.4,0
+Cusco,2017,73.8,0
+Huancavelica,2017,73.7,0
+Huánuco,2017,75.1,0
+Ica,2017,79.2,0
+Junín,2017,75.0,0
+La Libertad,2017,78.3,0
+Lambayeque,2017,79.1,0
+Lima,2017,79.4,0
+Loreto,2017,75.2,0
+Madre de Dios,2017,75.6,0
+Moquegua,2017,78.5,0
+Pasco,2017,75.2,0
+Piura,2017,76.7,0
+Puno,2017,73.8,0
+San Martín,2017,75.1,0
+Tacna,2017,77.1,0
+Tumbes,2017,76.8,0
+Ucayali,2017,74.5,0
+Amazonas,2018,74.3,0
+Áncash,2018,76.6,0
+Apurímac,2018,74.4,0
+Arequipa,2018,79.1,0
+Ayacucho,2018,74.1,0
+Cajamarca,2018,75.8,0
+Callao,2018,79.6,0
+Cusco,2018,74.0,0
+Huancavelica,2018,73.9,0
+Huánuco,2018,75.2,0
+Ica,2018,79.3,0
+Junín,2018,75.2,0
+La Libertad,2018,78.4,0
+Lambayeque,2018,79.2,0
+Lima,2018,79.6,0
+Loreto,2018,75.4,0
+Madre de Dios,2018,75.9,0
+Moquegua,2018,78.6,0
+Pasco,2018,75.4,0
+Piura,2018,76.9,0
+Puno,2018,74.0,0
+San Martín,2018,75.4,0
+Tacna,2018,77.3,0
+Tumbes,2018,77.0,0
+Ucayali,2018,74.7,0
+Amazonas,2019,74.4,0
+Áncash,2019,76.7,0
+Apurímac,2019,74.5,0
+Arequipa,2019,79.3,0
+Ayacucho,2019,74.2,0
+Cajamarca,2019,76.0,0
+Callao,2019,79.8,0
+Cusco,2019,74.1,0
+Huancavelica,2019,74.0,0
+Huánuco,2019,75.4,0
+Ica,2019,79.4,0
+Junín,2019,75.3,0
+La Libertad,2019,78.6,0
+Lambayeque,2019,79.3,0
+Lima,2019,79.8,0
+Loreto,2019,75.5,0
+Madre de Dios,2019,76.0,0
+Moquegua,2019,78.7,0
+Pasco,2019,75.5,0
+Piura,2019,77.0,0
+Puno,2019,74.1,0
+San Martín,2019,75.5,0
+Tacna,2019,77.4,0
+Tumbes,2019,77.1,0
+Ucayali,2019,74.9,0
+Amazonas,2020,74.6,0
+Áncash,2020,76.8,0
+Apurímac,2020,74.6,0
+Arequipa,2020,79.3,0
+Ayacucho,2020,74.3,0
+Cajamarca,2020,76.0,0
+Callao,2020,79.9,0
+Cusco,2020,74.3,0
+Huancavelica,2020,74.1,0
+Huánuco,2020,75.5,0
+Ica,2020,79.5,0
+Junín,2020,75.4,0
+La Libertad,2020,78.6,0
+Lambayeque,2020,79.4,0
+Lima,2020,79.9,0
+Loreto,2020,75.6,0
+Madre de Dios,2020,76.2,0
+Moquegua,2020,78.8,0
+Pasco,2020,75.6,0
+Piura,2020,77.1,0
+Puno,2020,74.2,0
+San Martín,2020,75.6,0
+Tacna,2020,77.5,0
+Tumbes,2020,77.2,0
+Ucayali,2020,75.0,0
+Amazonas,2021,74.7,1
+Áncash,2021,77.0,1
+Apurímac,2021,74.7,1
+Arequipa,2021,79.4,1
+Ayacucho,2021,74.4,1
+Cajamarca,2021,76.1,1
+Callao,2021,80.1,1
+Cusco,2021,74.4,1
+Huancavelica,2021,74.2,1
+Huánuco,2021,75.5,1
+Ica,2021,79.5,1
+Junín,2021,75.5,1
+La Libertad,2021,78.7,1
+Lambayeque,2021,79.5,1
+Lima,2021,80.1,1
+Loreto,2021,75.7,1
+Madre de Dios,2021,76.3,1
+Moquegua,2021,78.9,1
+Pasco,2021,75.7,1
+Piura,2021,77.2,1
+Puno,2021,74.4,1
+San Martín,2021,75.7,1
+Tacna,2021,77.7,1
+Tumbes,2021,77.3,1
+Ucayali,2021,75.1,1
+Amazonas,2022,74.8,1
+Áncash,2022,77.1,1
+Apurímac,2022,74.8,1
+Arequipa,2022,79.4,1
+Ayacucho,2022,74.5,1
+Cajamarca,2022,76.2,1
+Callao,2022,80.2,1
+Cusco,2022,74.5,1
+Huancavelica,2022,74.3,1
+Huánuco,2022,75.6,1
+Ica,2022,79.6,1
+Junín,2022,75.6,1
+La Libertad,2022,78.8,1
+Lambayeque,2022,79.5,1
+Lima,2022,80.2,1
+Loreto,2022,75.8,1
+Madre de Dios,2022,76.4,1
+Moquegua,2022,78.9,1
+Pasco,2022,75.8,1
+Piura,2022,77.3,1
+Puno,2022,74.4,1
+San Martín,2022,75.8,1
+Tacna,2022,77.7,1
+Tumbes,2022,77.4,1
+Ucayali,2022,75.2,1
+Amazonas,2023,75.0,1
+Áncash,2023,77.2,1
+Apurímac,2023,74.9,1
+Arequipa,2023,79.4,1
+Ayacucho,2023,74.6,1
+Cajamarca,2023,76.2,1
+Callao,2023,80.4,1
+Cusco,2023,74.7,1
+Huancavelica,2023,74.4,1
+Huánuco,2023,75.7,1
+Ica,2023,79.6,1
+Junín,2023,75.8,1
+La Libertad,2023,78.8,1
+Lambayeque,2023,79.5,1
+Lima,2023,80.4,1
+Loreto,2023,76.0,1
+Madre de Dios,2023,76.5,1
+Moquegua,2023,78.9,1
+Pasco,2023,75.9,1
+Piura,2023,77.4,1
+Puno,2023,74.6,1
+San Martín,2023,75.9,1
+Tacna,2023,77.9,1
+Tumbes,2023,77.5,1
+Ucayali,2023,75.4,1
+Amazonas,2024,75.1,1
+Áncash,2024,77.3,1
+Apurímac,2024,75.0,1
+Arequipa,2024,79.5,1
+Ayacucho,2024,74.7,1
+Cajamarca,2024,76.3,1
+Callao,2024,80.5,1
+Cusco,2024,74.8,1
+Huancavelica,2024,74.5,1
+Huánuco,2024,75.7,1
+Ica,2024,79.7,1
+Junín,2024,75.9,1
+La Libertad,2024,78.9,1
+Lambayeque,2024,79.6,1
+Lima,2024,80.5,1
+Loreto,2024,76.1,1
+Madre de Dios,2024,76.6,1
+Moquegua,2024,79.0,1
+Pasco,2024,76.0,1
+Piura,2024,77.5,1
+Puno,2024,74.7,1
+San Martín,2024,76.0,1
+Tacna,2024,78.0,1
+Tumbes,2024,77.6,1
+Ucayali,2024,75.5,1
+Amazonas,2025,75.2,1
+Áncash,2025,77.4,1
+Apurímac,2025,75.1,1
+Arequipa,2025,79.6,1
+Ayacucho,2025,74.8,1
+Cajamarca,2025,76.4,1
+Callao,2025,80.7,1
+Cusco,2025,75.0,1
+Huancavelica,2025,74.6,1
+Huánuco,2025,75.8,1
+Ica,2025,79.8,1
+Junín,2025,76.0,1
+La Libertad,2025,79.0,1
+Lambayeque,2025,79.7,1
+Lima,2025,80.7,1
+Loreto,2025,76.2,1
+Madre de Dios,2025,76.7,1
+Moquegua,2025,79.1,1
+Pasco,2025,76.1,1
+Piura,2025,77.6,1
+Puno,2025,74.8,1
+San Martín,2025,76.1,1
+Tacna,2025,78.1,1
+Tumbes,2025,77.7,1
+Ucayali,2025,75.7,1
+Amazonas,2026,75.3,1
+Áncash,2026,77.5,1
+Apurímac,2026,75.2,1
+Arequipa,2026,79.6,1
+Ayacucho,2026,74.9,1
+Cajamarca,2026,76.5,1
+Callao,2026,80.9,1
+Cusco,2026,75.2,1
+Huancavelica,2026,74.7,1
+Huánuco,2026,75.9,1
+Ica,2026,79.9,1
+Junín,2026,76.1,1
+La Libertad,2026,79.0,1
+Lambayeque,2026,79.7,1
+Lima,2026,80.9,1
+Loreto,2026,76.3,1
+Madre de Dios,2026,76.8,1
+Moquegua,2026,79.2,1
+Pasco,2026,76.2,1
+Piura,2026,77.7,1
+Puno,2026,74.9,1
+San Martín,2026,76.2,1
+Tacna,2026,78.2,1
+Tumbes,2026,77.8,1
+Ucayali,2026,75.8,1
+Amazonas,2027,75.4,1
+Áncash,2027,77.6,1
+Apurímac,2027,75.3,1
+Arequipa,2027,79.7,1
+Ayacucho,2027,75.0,1
+Cajamarca,2027,76.6,1
+Callao,2027,81.0,1
+Cusco,2027,75.3,1
+Huancavelica,2027,74.8,1
+Huánuco,2027,76.0,1
+Ica,2027,80.0,1
+Junín,2027,76.2,1
+La Libertad,2027,79.1,1
+Lambayeque,2027,79.8,1
+Lima,2027,81.0,1
+Loreto,2027,76.4,1
+Madre de Dios,2027,76.9,1
+Moquegua,2027,79.3,1
+Pasco,2027,76.3,1
+Piura,2027,77.7,1
+Puno,2027,75.0,1
+San Martín,2027,76.3,1
+Tacna,2027,78.3,1
+Tumbes,2027,77.9,1
+Ucayali,2027,75.9,1
+Amazonas,2028,75.6,1
+Áncash,2028,77.8,1
+Apurímac,2028,75.4,1
+Arequipa,2028,79.7,1
+Ayacucho,2028,75.2,1
+Cajamarca,2028,76.6,1
+Callao,2028,81.2,1
+Cusco,2028,75.5,1
+Huancavelica,2028,75.0,1
+Huánuco,2028,76.1,1
+Ica,2028,80.0,1
+Junín,2028,76.4,1
+La Libertad,2028,79.1,1
+Lambayeque,2028,79.8,1
+Lima,2028,81.2,1
+Loreto,2028,76.6,1
+Madre de Dios,2028,77.0,1
+Moquegua,2028,79.3,1
+Pasco,2028,76.5,1
+Piura,2028,77.8,1
+Puno,2028,75.1,1
+San Martín,2028,76.5,1
+Tacna,2028,78.4,1
+Tumbes,2028,78.0,1
+Ucayali,2028,76.1,1
+Amazonas,2029,75.7,1
+Áncash,2029,77.9,1
+Apurímac,2029,75.5,1
+Arequipa,2029,79.8,1
+Ayacucho,2029,75.3,1
+Cajamarca,2029,76.7,1
+Callao,2029,81.4,1
+Cusco,2029,75.6,1
+Huancavelica,2029,75.1,1
+Huánuco,2029,76.2,1
+Ica,2029,80.1,1
+Junín,2029,76.5,1
+La Libertad,2029,79.2,1
+Lambayeque,2029,79.9,1
+Lima,2029,81.4,1
+Loreto,2029,76.7,1
+Madre de Dios,2029,77.1,1
+Moquegua,2029,79.4,1
+Pasco,2029,76.6,1
+Piura,2029,77.9,1
+Puno,2029,75.1,1
+San Martín,2029,76.6,1
+Tacna,2029,78.4,1
+Tumbes,2029,78.1,1
+Ucayali,2029,76.2,1
+Amazonas,2030,75.8,1
+Áncash,2030,78.0,1
+Apurímac,2030,75.6,1
+Arequipa,2030,79.9,1
+Ayacucho,2030,75.4,1
+Cajamarca,2030,76.8,1
+Callao,2030,81.6,1
+Cusco,2030,75.8,1
+Huancavelica,2030,75.2,1
+Huánuco,2030,76.3,1
+Ica,2030,80.2,1
+Junín,2030,76.6,1
+La Libertad,2030,79.3,1
+Lambayeque,2030,79.9,1
+Lima,2030,81.5,1
+Loreto,2030,76.8,1
+Madre de Dios,2030,77.2,1
+Moquegua,2030,79.5,1
+Pasco,2030,76.7,1
+Piura,2030,78.0,1
+Puno,2030,75.2,1
+San Martín,2030,76.7,1
+Tacna,2030,78.5,1
+Tumbes,2030,78.2,1
+Ucayali,2030,76.3,1

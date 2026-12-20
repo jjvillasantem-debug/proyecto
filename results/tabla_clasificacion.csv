@@ -1,0 +1,3 @@
+modelo,exactitud,precisión,sensibilidad,F1,ROC-AUC,VN,FP,FN,VP
+Regresión logística,0.927,0.91,0.914,0.912,0.988,326,22,21,223
+Random Forest,0.929,0.904,0.926,0.915,0.987,324,24,18,226
